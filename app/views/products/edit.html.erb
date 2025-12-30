@@ -1,0 +1,23 @@
+<div class="product-edit-page">
+  <h1 class="page-title">Edit Product</h1>
+
+  <div class="edit-form">
+    <%= render "form", product: @product %>
+  </div>
+
+  <% if @product.featured_image.attached? %>
+    <div class="current-image">
+      <%= image_tag @product.featured_image, width: 200, class: "product-image" %>
+
+      <%= button_to "Remove Image",
+            remove_featured_image_product_path(@product),
+            method: :delete,
+            data: { turbo_confirm: "Remove this image?" },
+            class: "remove-image-btn" %>
+    </div>
+  <% end %>
+
+  <div class="edit-actions">
+    <%= link_to "Cancel", @product, class: "cancel-link" %>
+  </div>
+</div>

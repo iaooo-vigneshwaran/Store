@@ -1,0 +1,28 @@
+<%= form_with model: product, class: "product-form" do |form| %>
+
+  <% if form.object.errors.any? %>
+    <p class="form-error">
+      <%= form.object.errors.full_messages.first %>
+    </p>
+  <% end %>
+
+  <div class="form-field">
+    <%= form.label :name %>
+    <%= form.text_field :name, class: "form-input" %>
+  </div>
+
+  <div class="form-field">
+    <%= form.label :featured_image %>
+    <%= form.file_field :featured_image, accept: "image/*", class: "form-input" %>
+  </div>
+
+  <div class="form-field">
+    <%= form.label :inventory_count %>
+    <%= form.number_field :inventory_count, class: "form-input" %>
+  </div>
+
+  <div class="form-actions">
+    <%= form.submit class: "form-submit" %>
+  </div>
+
+<% end %>

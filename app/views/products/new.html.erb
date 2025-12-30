@@ -1,0 +1,11 @@
+<div class="product-new-page">
+  <h1 class="page-title">New Product</h1>
+
+  <div class="new-form">
+    <%= render "form", product: @product %>
+  </div>
+
+  <div class="page-actions">
+    <%= link_to "Cancel", products_path, class: "cancel-link" %>
+  </div>
+</div>

@@ -1,0 +1,512 @@
+/* ===== Global Layout ===== */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Nav links & buttons */
+nav a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav form {
+  margin: 0;
+}
+
+nav button {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: #c82333;
+}
+
+/* Main content */
+main {
+  max-width: 1024px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Authentication Page ===== */
+
+.auth-page {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.auth-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Auth form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-page .form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-page label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.auth-page .form-input {
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.auth-page .form-input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Submit button */
+.auth-submit {
+  width: 100%;
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Products index page ONLY */
+.products-page {
+  max-width: 800px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.products-page .products-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+/* Products list */
+.products-page .products-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Individual product */
+.products-page .product-item {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fafafa;
+}
+
+.products-page .product-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* Product link */
+.products-page .product-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.products-page .product-link:hover {
+  color: #007bff;
+}
+
+/* Login link */
+.products-page .login-link {
+  margin-right: 12px;
+  color: #555;
+  text-decoration: none;
+}
+
+.products-page .login-link:hover {
+  text-decoration: underline;
+}
+
+/* New product button */
+.products-page .new-product-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  margin-bottom: 20px;
+  background-color: #28a745;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.products-page .new-product-btn:hover {
+  background-color: #218838;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Product edit page ONLY */
+.product-edit-page {
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.product-edit-page .page-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* Form container */
+.product-edit-page .edit-form {
+  margin-bottom: 24px;
+}
+
+/* Current image section */
+.product-edit-page .current-image {
+  margin-bottom: 20px;
+}
+
+.product-edit-page .product-image {
+  display: block;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+/* Remove image button */
+.product-edit-page .remove-image-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product-edit-page .remove-image-btn:hover {
+  background-color: #c82333;
+}
+
+/* Footer actions */
+.product-edit-page .edit-actions {
+  margin-top: 20px;
+}
+
+.product-edit-page .cancel-link {
+  color: #555;
+  text-decoration: none;
+}
+
+.product-edit-page .cancel-link:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Reusable product form component */
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Error message */
+.product-form .form-error {
+  color: #dc3545;
+  background-color: #fdecea;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* Field wrapper */
+.product-form .form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Labels */
+.product-form label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Inputs */
+.product-form .form-input {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.product-form .form-input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Submit button */
+.product-form .form-submit {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.product-form .form-submit:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Product new page ONLY */
+.product-new-page {
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.product-new-page .page-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* Form container */
+.product-new-page .new-form {
+  margin-bottom: 20px;
+}
+
+/* Footer actions */
+.product-new-page .page-actions {
+  margin-top: 20px;
+}
+
+.product-new-page .cancel-link {
+  color: #555;
+  text-decoration: none;
+}
+
+.product-new-page .cancel-link:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Product show page ONLY */
+.product-show-page {
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.product-show-page .product-title {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+/* Description */
+.product-show-page .product-description {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Image */
+.product-show-page .product-image-wrapper {
+  margin-bottom: 20px;
+}
+
+.product-show-page .product-image {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Actions */
+.product-show-page .product-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Links */
+.product-show-page .back-link,
+.product-show-page .edit-link {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.product-show-page .back-link:hover,
+.product-show-page .edit-link:hover {
+  text-decoration: underline;
+}
+
+/* Delete button */
+.product-show-page .delete-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product-show-page .delete-btn:hover {
+  background-color: #c82333;
+}

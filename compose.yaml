@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    environment:
+      - 5a8349e01a80fe3b418500f6b05e8c8c
+    ports:
+      - "3000:80"

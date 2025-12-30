@@ -1,0 +1,15 @@
+<div class="products-page">
+    <%= link_to "Login", new_session_path, class: "login-link" unless authenticated? %>
+
+    <%= link_to "New Product", new_product_path, class: "new-product-btn" if authenticated? %>
+    
+  <h1 class="products-title">Products</h1>
+
+  <div class="products-list">
+    <% @products.each do |product| %>
+      <div class="product-item">
+        <%= link_to product.name, product_path(product), class: "product-link" %>
+      </div>
+    <% end %>
+  </div>
+</div>
